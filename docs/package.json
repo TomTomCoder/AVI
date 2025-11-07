@@ -1,0 +1,22 @@
+{
+  "name": "avi-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "pdf": "node scripts/export-docs.mjs",
+    "lint": "eslint --max-warnings=0 --ext .ts examples",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.46.3",
+    "@typescript-eslint/parser": "^8.46.3",
+    "eslint": "^9.39.1",
+    "md-to-pdf": "^5.2.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.3",
+    "vitepress": "^1.2.0"
+  }
+}
